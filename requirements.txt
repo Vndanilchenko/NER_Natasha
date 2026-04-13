@@ -2,5 +2,5 @@
 git+https://github.com/natasha/yargy.git#egg=yargy
 
 # dev
-pytest==3.2.1
+pytest==9.0.3
 pytest-pep8==1.0.6
